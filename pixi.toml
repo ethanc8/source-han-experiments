@@ -1,0 +1,18 @@
+[workspace]
+authors = ["ethanc8 <echaroenpitaks@gmail.com>"]
+channels = ["conda-forge", "https://prefix.dev/type-forge"]
+name = "source-han-experiments"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+"python" = ">=3.13.0"
+"perl" = ">=5.32.1"
+"adobe-perl-scripts" = ">=20230627"
+"ghostscript" = ">=10.04.0"
+
+[pypi-dependencies]
+"afdko" = ">=4.0.2"
+
